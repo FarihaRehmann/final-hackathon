@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.heading-mobile{
+    text-align: center;
+    color: rgb(124, 124, 124);
+}
+.tere-button{
+    color: #75BF7A;
+}
+.para-features{
+    text-align: center;
+}
+.img-class{
+    justify-content: end;
+}
+.heading-paragraph{
+    justify-content: start;
+}
+.heading{
+color: #75BF7A;
+height: 400px;
+}
+.btn-class{
+    background: #000000;
+}
+.footer-para{
+    color: #5a5a5a;
+}
+ 
